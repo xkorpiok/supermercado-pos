@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+    body * {
+        visibility: hidden !important;
+    }
+
+    .receipt-printable,
+    .receipt-printable * {
+        visibility: visible !important;
+    }
+
+    .receipt-printable {
+        display: block !important;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        background: white;
+        padding: 24px;
+    }
+}
